@@ -1,0 +1,26 @@
+{
+  "generatedAt": "2026-12-01T21:44:38.400Z",
+  "previousScrapedAt": "2026-12-01T21:27:51.603Z",
+  "firstRun": false,
+  "summary": {
+    "total": 0,
+    "note": "No content changes detected since the previous capture.",
+    "addedChallenges": 0,
+    "removedChallenges": 0,
+    "changedChallenges": 0,
+    "programmePagesChanged": 0
+  },
+  "challenges": {
+    "added": [],
+    "removed": [],
+    "changed": []
+  },
+  "enterprises": {
+    "added": [],
+    "removed": [],
+    "changed": []
+  },
+  "programmePages": [],
+  "faqChanged": false,
+  "evaluationChanged": false
+}

@@ -1,0 +1,97 @@
+ KAMA Ethiopia - Application Portal 
+ Loading . . . 
+ Home Explore & Apply Application Clinic FAQ 
+ Sign In Apply Now 
+ Terms of Use
+ Application Portal Terms of Use
+ Download Terms PDF 
+ Last updated: November 26, 2026
+ These Terms of Use (the “Terms”) govern access to and use of the application portal (the “Portal”) operated by Ethiopian Investment Holdings , a state holding company established under Proclamation No. 1263/2021 and Regulation No. 487/2022, with its principal place of business at Kirkos Sub-city, Woreda 05, House No. New, EIH Head Quarter 17th floor, Addis Ababa, Ethiopia (hereinafter referred to as the “EIH,” “Program Host,” “we,” “us,” or “our”) for applications to Kama, a flagship initiative of the Ethiopian Investment Holdings designed to connect our State-Owned Enterprises (SOEs) with the country’s brightest startups, entrepreneurs, and innovators to solve real business challenges and unlock new opportunities.
+ The Portal enables eligible applicants to create an account, submit application materials, and participate in the Program’s review and selection process. By accessing or using the Portal, creating an account, or submitting an application, you confirm that you have read, understood, and agree to be bound by these Terms and any policies referenced herein. If you act on behalf of a registered company, or a startup, you represent and warrant that you have authority to bind that entity to these Terms. If you do not agree to these Terms, you must not access or use the Portal or submit any application materials.
+ Section 1 · Non-Confidentiality and Unsolicited Submissions
+ 1.1 No Confidentiality or Fiduciary Relationship 
+ You acknowledge and agree that the submission of an application, pitch deck, video, or any related information through this Portal (collectively, “Application Materials”) does not create a confidential, trade secret, fiduciary, or special relationship between you (or your startup entity) and the Program Host. All Application Materials submitted via this Portal shall be deemed non-confidential . The Program Host is under no obligation, express or implied, to maintain the confidentiality of any information provided prior to formal admission and execution of a separate Agreement.
+ 1.2 Independent Development and Overlap Protection 
+ You acknowledge that the Program Host, its affiliates, corporate partners, selection committees, and venture advisors review thousands of startup applications and are constantly developing, evaluating, funding, and mentoring new technologies and business concepts. You explicitly recognize that the Program Host or its network may:
+ (a) Already be working on, researching, or developing ideas, business models, software, or technical solutions that are similar or identical to those contained in your Application Materials; or
+ (b) Receive applications from third parties that contain concepts, products, or technologies substantially similar or identical to yours.
+ Nothing in these Terms of Use, nor your submission of Application Materials, shall restrict or impair the Program Host’s absolute right to pursue, develop, acquire, fund, commercialize, or mentor any similar or competing products, services, ideas, or technologies, whether independently developed or received from third parties.
+ 1.3 Complete Waiver of Claims 
+ To the maximum extent permitted by applicable law, you, on behalf of yourself, your startup entity, co-founders, investors, and successors, hereby irrevocably waive, release, and discharge the Program Host, its directors, officers, employees, selection committee members, corporate partners, and affiliates from any and all past, present, or future claims, liabilities, demands, or causes of action arising out of or related to:
+ (a) The review, evaluation, or processing of your Application Materials;
+ (b) The alleged misuse, theft, copying, or misappropriation of any idea, business model, product concept, or technical design submitted through this Portal; or
+ (c) The independent development or funding by the Program Host or its partners of technology or business models that overlap with or compete against your startup.
+ 1.4 CRITICAL SUBMISSION WARNING (DO NOT SUBMIT TRADE SECRETS) 
+ You are strongly advised not to upload, submit, or disclose any raw source code, proprietary algorithms, unpatented technical blueprints, trade secrets, sensitive financial data, or highly confidential proprietary information in this initial application form. Application Materials should be limited strictly to general high-level business overviews, non-confidential product descriptions, public pitch decks, and team background information. The protection of proprietary trade secrets and technical IP is governed under a separate Agreement if you are formally selected for the Program.
+ Section 2 · Application Representation and Accuracy Warranties
+ 2.1 Accuracy and Truthfulness of Data 
+ You represent and warrant that all information, metrics, figures, and statements contained within your Application Materials are accurate, current, complete, truthful, and not misleading in any material respect. Without limiting the generality of the foregoing, you explicitly warrant that:
+ (a) Metrics & Financials: All reported revenue figures, monthly active user (MAU) counts, customer retention numbers, annual run rates, financial projections, and general traction metrics reflect real, verifiable, and unmanipulated business data;
+ (b) Corporate & Cap Table Data: All summaries of your capitalization table, ownership structure, funding history, valuation caps, and list of existing investors are accurate and up to date;
+ (c) Team & Backgrounds: All founder biographies, educational credentials, work histories, employment statuses, and team roles provided are true and accurate; and
+ (d) Ownership: All claims regarding ownership of, or rights to, the intellectual property (if any), inventions, source code, designs, and patents supporting your product or service are true and legally valid.
+ 2.2 Legal Authority to Submit 
+ You represent and warrant that you possess the full legal right, power, and legal authority to execute these Terms of Use and submit the Application Materials on behalf of the applicant entity, its founding team, co-founders, shareholders, and officers. You confirm that your submission does not violate any employment agreement, founder agreement, non-compete clause, non-disclosure agreement, or corporate policy to which you or your co-founders are bound.
+ 2.3 Non-Infringement Warranty 
+ You represent and warrant that all materials uploaded to or submitted through the Portal, including but not limited to pitch decks, software demos, whitepapers, executive summaries, graphic designs, and video submissions are original to your startup or properly licensed. You explicitly warrant that your Application Materials do not, and will not, misappropriate, infringe upon, or violate any third-party copyright, trademark, patent, trade secret, privacy right, publicity right, or other proprietary interest.
+ 2.4 Consequences of Misrepresentation 
+ The Program Host reserves the right, in its sole discretion, to immediately disqualify any applicant, revoke any offer of admission, or terminate any participation rights without penalty if it discovers that any representation or warranty made under this Section 2 was false, misleading, fraudulent, or inaccurate when made.
+ Section 3 · Submission Consent and Evaluation Scope
+ 3.1 Evaluation License Grant 
+ By submitting Application Materials through this Portal, you hereby grant the Program Host a non-exclusive license to host, store, stream, copy, reproduce, modify, format, transmit, and display such Application Materials strictly for the purposes of reviewing, processing, scoring, screening, and evaluating your application for admission to the Program.
+ 3.2 Scope of Evaluator Access 
+ You acknowledge and consent to the Program Host sharing, disclosing, and distributing your Application Materials beyond its direct internal employees. To facilitate a comprehensive assessment, your application may be reviewed by and shared with external selection committee members, implementing partners, affiliated venture capital partners, corporate sponsors, State Owned Enterprises, Government institutions, technical experts, industry mentors, and third-party software evaluation platforms (“Designated Evaluators”). The Program Host maintains administrative governance over these Designated Evaluators to ensure submissions are reviewed solely within the scope of the program’s selection process.
+ 3.3 Consent to Identity Verification and Background Screening 
+ By submitting an application, you and your founding team explicitly authorize the Program Host (and its designated third-party screening providers) to conduct standard due diligence, identity verification, reference validation, and public-record background screening. This consent permits the Program Host to verify:
+ (a) Founder identities, employment histories, and educational credentials;
+ (b) Corporate registry status, legal entity standings, and corporate filings; and
+ (c) Publicly available regulatory, watch-list, sanction, or legal records to ensure compliance with applicable global compliance standards (e.g., KYC/AML regulations).
+ Section 4 · No Obligation and Disclaimer of Guarantee
+ 4.1 No Guarantee of Admission 
+ You explicitly acknowledge and agree that accessing this Portal, submitting Application Materials, receiving a high evaluation score, or being invited to attend an interview or pitch session does not create any entitlement, guarantee, or promise of admission into the Program.
+ 4.2 Absolute Discretion 
+ The Program Host retains sole, absolute, and unreviewable discretion regarding all selection, screening, and admission decisions. The Program Host is under no legal obligation to:
+ (a) Accept any application, regardless of qualifications or metrics;
+ (b) Provide written feedback, evaluation scoring, or rationale regarding any rejection decision; or
+ (c) Disclose the composition, deliberative notes, or internal voting of its selection committee.
+ 4.3 No Obligation for Funding or Procurement 
+ Submission of an application creates no obligation, promise, or contract on the part of the Program Host, its corporate sponsors, or affiliated venture arms to provide seed capital, grant funding, commercial pilot agreements, procurement contracts, or formal business partnerships.
+ 4.4 Costs and Expenses 
+ You acknowledge and agree that your startup is solely responsible for all costs, expenses, and time incurred in preparing and submitting your Application Materials, attending interviews, or participating in preliminary selection events. The Program Host shall not reimburse any expenses incurred in connection with the application process, regardless of the outcome.
+ Section 5 · Portal Security and Acceptable Use
+ 5.1 Acceptable Use and Security Rules 
+ You agree to access and use this Portal strictly for lawful purposes and in accordance with these Terms of Use. You explicitly agree that you shall not, and shall not attempt to:
+ (a) Upload, transmit, or distribute any virus, Trojan horse, worm, logic bomb, or other malicious software designed to disrupt, compromise, or limit the functionality of the Portal or the Program Host’s infrastructure;
+ (b) Use any robot, spider, scraper, automated script, or other automated means to access, mine, extract, or index data from the Portal;
+ (c) Reverse-engineer, decompile, disassemble, or attempt to derive the source code or underlying software mechanics of the Portal; or
+ (d) Probe, scan, or test the vulnerability of the Portal, or bypass or circumvent any authentication, encryption, or security measures put in place by the Program Host.
+ 5.2 Account Security 
+ If creating an applicant portal account, you are responsible for maintaining the strict confidentiality of your account credentials (including usernames and passwords). You accept full legal responsibility for all actions, uploads, and data submissions occurring under your account. You agree to notify the Program Host immediately upon suspecting any unauthorized access or breach of your credentials.
+ 5.3 Submission Deadline & Technical Disclaimers 
+ The Program Host provides the Portal on an “AS IS” and “AS AVAILABLE” basis. The Program Host makes no representations or warranties that the Portal will operate uninterrupted, error-free, or free of transmission delays. The Program Host explicitly disclaims all liability for:
+ (a) Lost, delayed, corrupted, or unsubmitted applications resulting from network congestion, server downtime, power outages, or internet connectivity failures; or
+ (b) Failure to submit Application Materials prior to published cohort application deadlines due to technical disruptions or user error.
+ Section 6 · Data Retention and Communication Consent
+ 6.1 Communication Consent 
+ By submitting your email address and contact details through the Portal, you explicitly consent to receive electronic communications from the Program Host regarding your application status, interview invitations, cohort updates, and future program cycles.
+ 6.2 Data Retention Policy 
+ You acknowledge and agree that the Program Host may retain your Application Materials, applicant account data, and evaluation logs following the conclusion of the application cycle for the following legitimate business purposes:
+ (a) Maintaining historical records and legal compliance logs;
+ (b) Conducting internal analytics, trend reporting, and program efficacy evaluations; and
+ (c) Considering your startup for future cohort opportunities, specialized grants, or secondary invitation rounds, unless you explicitly request deletion pursuant to Section 6.3.
+ 6.3 Data Deletion and Privacy Rights 
+ The handling of any personal data submitted via the Portal is governed by our Data Privacy Policy. In accordance with the applicable Personal Data Protection laws of Ethiopia, you may submit a formal request to access, correct, or delete personal data associated with your founder profile by contacting info@kama.et . However, you acknowledge that certain types of data may be retained for legally mandated audit logs as permitted or required under applicable law and our Data Privacy Policy.
+ 6.4 No Duty to Return Physical or Digital Materials 
+ The Program Host has no obligation to return, package, or restore any pitch decks, media files, demo videos, or documents uploaded to the Portal. You are solely responsible for maintaining backup copies of all materials submitted.
+ Contact
+ +251 (0)111 70 45 70 
+ info@kama.et 
+ EIH Building, 17th Floor, Addis Ababa, Ethiopia
+ Explore
+ Home Explore & Apply Application Clinic How It Works FAQ Apply Now 
+ Legal
+ Terms & Conditions Privacy Policy Ethiopian Investment Holdings (eih.et) Learn more: kama.et 
+ Follow KAMA
+ © 2026 KAMA Ethiopia. All rights reserved.
+ Delivered by × 
+ 

@@ -1,0 +1,68 @@
+ KAMA Ethiopia - Application Portal 
+ Loading . . . 
+ Home Explore & Apply Application Clinic FAQ 
+ Sign In Apply Now 
+ Privacy Policy
+ Privacy Policy & Data Protection Notice
+ Download Privacy PDF 
+ Last updated: November 26, 2026
+ This Privacy Policy and Data Protection Notice (“Privacy Policy”) applies to all personal data and commercial information collected, processed, and stored through this application portal (“Portal”). The data controller responsible for your personal data is Ethiopian Investment Holdings , a state holding company established under the Definitions of Powers and Duties of the Executive Organs of the Federal Democratic Republic of Ethiopia Proclamation No. 1263/2021 and the Definition of Objectives and Functions of the Ethiopian Investment Holdings Council of Ministers Regulation No. 487/2022, with its principal place of business at Kirkos Sub-city, Woreda 05, House No. New, EIH Head Quarter 17th floor, Addis Ababa, Ethiopia (hereinafter referred to as the “EIH,” “Program Host,” “we,” “us,” or “our”).
+ This Privacy Policy applies strictly to individuals accessing the Portal, creating applicant accounts, or submitting information on behalf of an applying startup company (“Applicants,” “Founders,” “you,” or “your”). This notice governs our data use during the application, screening, and evaluation phases. If your startup is accepted into the Program, the processing of data during active participation will be governed by this Data Privacy Policy together with a separate Agreement to be entered into by you and the Program Host.
+ 1. Categories of Data We Collect
+ 1.1 We collect the following categories of data directly from you, automatically through your interaction with the Portal, and from select third-party verification sources:
+ I. Founder and Team Personal and Account Information Provided Directly: Contact identifiers including full names, birthdate, email addresses, phone numbers, country of residence, mailing addresses, and Fayda Digital ID. Professional profiles including educational background, employment history, prior startup experience, team roles, and links to public professional profiles (e.g., LinkedIn).
+ II. Company, Financial, and Pitch Data Provided Directly: Corporate structure including company/business name, country of incorporation, TIN no., commercial registration, business license, and list of existing shareholders. Commercial metrics including revenue figures, active user metrics, unit economics, valuation caps, funding history, and financial projections. Pitch & product materials including uploaded pitch decks, executive summaries, demo videos, whitepapers, and non-confidential product summaries.
+ III. Technical and Usage Data Collected Automatically: System logs & device data including IP addresses, browser type and version, operating system, device hardware identifiers, language preferences, and Portal usage analytics to keep the service running and secure.
+ IV. Authentication Information: If you sign in with Google, we receive your name, email, and profile picture from Google.
+ 2. Basis and Purpose of Processing
+ 2.1 We process your personal data strictly in accordance with applicable global data protection principles and the Ethiopian Personal Data Protection Proclamation No. 1321/2024. Depending on the specific stage of the selection process and the nature of the information involved, our processing relies on distinct legal grounds, including pre-contractual necessity, compliance with legal obligations, legitimate business interests, and explicit consent.
+ 2.2 We process your personal data for the following legal purposes including: 
+ I. To evaluate prospective candidates and review your qualifications, score your business model, conduct technical feasibility assessments, and determine your startup’s eligibility for admission into the program.
+ II. To comply with our legal obligations and our legitimate interest in mitigating corporate risk, including conducting standard identity checks, verifying corporate authority, and performing anti-money laundering (AML), know-your-customer (KYC), and global sanctions list screenings to ensure full compliance with applicable statutory and regulatory requirements.
+ III. To maintain, secure, and optimize our digital infrastructure, manage applicant user accounts, enforce technical acceptable use policies, prevent automated bot submissions, monitor server stability, and safeguard the portal against unauthorized access or cyber threats.
+ IV. To manage cohort selection operations, maintain a pipeline of promising ventures, communicate critical administrative updates, notify you of evaluation outcomes, future program invitations, promotional content, specialized grant opportunities, or secondary review rounds, schedule pitch interviews, and coordinate logistics related to your application.
+ 2.3 You maintain the absolute right to opt out of future sourcing communications or request data deletion at any time.
+ 3. Sharing Your Data
+ 3.1 We do not sell, rent, or trade your personal data to third parties for commercial purposes. However, when it serves a justified business purpose including the execution of a thorough and rigorous selection process, we share submitted data with the following recipients provided it does not unfairly infringe upon your privacy rights:
+ I. Internal Program Personnel: Access is granted to internal program managers, selection committee, corporate executives, and administrative staff managing the cohort intake on a “need-to-know” basis.
+ II. External Selection Panels and Evaluators: Your application materials may be shared with designated external evaluators including affiliated venture capital partners, implementation partners, corporate sponsors, industry experts, and external mentors on a “need-to-know” basis to assess technical feasibility and market viability.
+ III. Third-Party Service Providers: Vendors who provide technical infrastructure and operational services under strict confidentiality including cloud hosting, identity and background vendors, and SaaS application software providers under strict confidentiality.
+ IV. Legal and Regulatory Disclosures: To authorities, when we are legally required to do so by applicable laws, regulations, or formal government demands. This includes complying with valid court orders, warrants, or tax reporting requirements; and when we believe it is necessary to investigate fraud, defend against security threats, or protect the rights, safety, and property of applicants, our company, or the public.
+ 4. Data Retention and Disposal
+ 4.1 We retain personal data for as long as the application review process and for a reasonable period afterwards as required for legal, tax, accounting, or operational purposes in the following manner:
+ 4.1.1 Accepted Applicants: If your startup is selected and accepts admission into the Program, your Application Materials and personal profile data will be transitioned into our active program management system and governed by a separate Agreement.
+ 4.1.2 Non-Selected Applicants: If your application is declined or withdrawn, we retain your data in accordance with the following defined operational schedules:
+ (a) Pitch & Financial Data: Pitch decks and video submissions are permanently deleted or fully anonymized within twelve (12) months following the final cohort selection announcement.
+ (b) Basic Profile & Contact Information: Founder names, emails, company names, and high-level summaries may be retained for up to thirty-six (36) months to facilitate invitations to future cohorts, specialized grants, or secondary review rounds, unless you exercise your right to request earlier deletion.
+ 4.2 Legal Retention Mandates: Identity verification data and background screening results may be retained for as long as ten (10) years, where required to satisfy legal, tax, anti-money laundering, or regulatory compliance requirements.
+ 5. Data Subject Rights
+ 5.1 Subject to applicable privacy laws, you may as a data subject request to exercise the following rights regarding your personal data:
+ (a) Right to Access: You may request confirmation as to whether we are processing your personal data, as well as a copy of the personal data we hold about you.
+ (b) Right to Rectification: You may request that we correct, update, or complete any inaccurate or incomplete personal data we hold about you.
+ (c) Right to Erasure: You may request that we delete or anonymize your personal data, subject to certain legal exceptions (such as compliance with tax or legal retention obligations).
+ (d) Right to Restrict Processing: You may request that we temporarily or permanently limit the processing of your personal data under specific circumstances (e.g., while we verify the accuracy of your data).
+ (e) Right to Withdraw Consent: Where our processing is based on your consent, you may request to withdraw your consent at any time without affecting the lawfulness of any processing conducted prior to your withdrawal.
+ To exercise these rights, contact us using the details in Section 7.
+ 6. Security
+ 6.1 We implement robust, industry-standard administrative, technical, physical, and organizational measures designated to protect your personal data from unauthorized or unlawful disclosure, access and processing, accidental loss, alteration, destruction, or damage including:
+ I. End-to-end encryption for data in transit utilizing Transport Layer Security (TLS 1.3) and data at rest utilizing AES-256 encryption standards;
+ II. Strict Role-Based Access Control (RBAC) and Multi-Factor Authentication (MFA) restricting evaluator access strictly to assigned application files; and
+ III. System monitoring: regular security vulnerability scans, intrusion detection protocols, and network activity logging.
+ 6.2 While we employ commercial best practices to protect your data, no internet-based transmission or digital storage system is fully impenetrable; please use a strong password and notify us if you suspect unauthorized access.
+ 7. Contact Us
+ 7.1 If you have questions, concerns, or requests regarding this Privacy Policy or our data handling practices, you may contact us:
+ Email: info@kama.et 
+ Address: Kirkos Sub-city, Woreda 05, House No. New, EIH Head Quarter 17th floor, Addis Ababa, Ethiopia.
+ 7.2 This Privacy Policy may be updated from time to time. We will notify you of material changes via email or an in-app notice.
+ Contact
+ +251 (0)111 70 45 70 
+ info@kama.et 
+ EIH Building, 17th Floor, Addis Ababa, Ethiopia
+ Explore
+ Home Explore & Apply Application Clinic How It Works FAQ Apply Now 
+ Legal
+ Terms & Conditions Privacy Policy Ethiopian Investment Holdings (eih.et) Learn more: kama.et 
+ Follow KAMA
+ © 2026 KAMA Ethiopia. All rights reserved.
+ Delivered by × 
+ 

@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "decisions": {},
+  "notes": {},
+  "compare": [],
+  "settings": {
+    "weights": {
+      "reward": 50,
+      "effort": 20,
+      "difficulty": 20,
+      "competition": 10
+    },
+    "sort": "priority",
+    "direction": "desc",
+    "view": "table",
+    "filters": {
+      "enterprise": "all",
+      "tier": "all",
+      "decision": "all",
+      "tag": "all",
+      "minFit": 0,
+      "search": ""
+    }
+  },
+  "lastVisited": null,
+  "updatedAt": "2026-12-07T15:31:56.802Z"
+}

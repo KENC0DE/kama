@@ -1,0 +1,10 @@
+import re,html,sys
+s=open(sys.argv[1]).read()
+t=re.sub(r'<script.*?</script>','',s,flags=re.S)
+t=re.sub(r'<style.*?</style>','',t,flags=re.S)
+t=re.sub(r'<(br|/p|/h\d|/li|/div|/section|/article|/summary|/details|/tr|/td|/th)[^>]*>','\n',t)
+t=re.sub(r'<[^>]+>',' ',t)
+t=html.unescape(t)
+t=re.sub(r'[ \t]+',' ',t)
+t=re.sub(r'\n\s*\n+','\n',t)
+print(t)

@@ -1,0 +1,221 @@
+{
+  "meta": {
+    "title": "KAMA Ethiopia — Cohort 1 programme essentials",
+    "cohort": "KAMA 2026 Round 1 / Cohort 1",
+    "capturedAt": "2026-12-01",
+    "sourceSite": "https://apply.kama.et/",
+    "applicationOpens": "2026-11-26",
+    "applicationCloses": "2027-01-07",
+    "deadlineNote": "7 January 2027 is the application deadline only. Nothing has to be built by then. Selection, the 4-week immersion, the 12-week pilot and commercialisation all happen after the deadline.",
+    "programmeLength": "Approximately 6–8 months for the core programme, with optional 3–12 months of post-commercialisation support.",
+    "contact": "info@kama.et · +251 (0)111 70 45 70 · EIH Building, 17th Floor, Addis Ababa",
+    "sourcePages": [
+      "https://apply.kama.et/",
+      "https://apply.kama.et/how-it-works",
+      "https://apply.kama.et/faq",
+      "https://apply.kama.et/clinic",
+      "https://apply.kama.et/apply",
+      "https://apply.kama.et/terms",
+      "https://apply.kama.et/privacy"
+    ]
+  },
+  "summary": "KAMA is an open-innovation and venture-building programme run by Ethiopian Investment Holdings (EIH) with ALX Ethiopia. Eight state-owned or state-linked enterprises publish operational challenges; selected innovators get enterprise data, sites, counterparts and a structured 4-week immersion + 12-week pilot to test a solution in live operations. It is equity-free and free to apply. The core programme is about 6–8 months, and at least one founder must commit seriously (20 hrs/week, full-time during the 12-week pilot).",
+  "atAGlance": [
+    { "label": "Partner enterprises", "value": "8", "note": "State-owned or state-linked, spanning aviation, power, development banking, agriculture, manufacturing, digital ID, tourism and security printing." },
+    { "label": "Published challenges", "value": "21", "note": "Track 1A challenge statements. Track 1B (own idea to an enterprise) and Track 2 (national/market solution) are separate routes." },
+    { "label": "Application deadline", "value": "7 Jan 2027", "note": "Opened 26 Nov 2026. This is only the application cutoff." },
+    { "label": "Core programme", "value": "~6–8 months", "note": "4-week immersion + 12-week (3-month) pilot + 3-month commercialisation." },
+    { "label": "Immersion", "value": "4 weeks in Addis Ababa", "note": "In person; accommodation provided for selected teams (regional applicants explicitly)." },
+    { "label": "Pilot", "value": "12 weeks in live operations", "note": "At least one founder must work on it full-time for the 12 weeks." },
+    { "label": "Commercialisation", "value": "3 months", "note": "Scaling roadmap and customer onboarding; post-support may continue 3–12 months." },
+    { "label": "Commitment", "value": "20 hrs/week", "note": "Track cards say for the full programme; eligibility wording says minimum 20 hrs/week during immersion. Pilot requires one full-time founder." },
+    { "label": "Cost / equity", "value": "No fee, no equity", "note": "KAMA states it takes no equity. Pilot and IP terms are in the programme agreement." },
+    { "label": "Applications allowed", "value": "One per team/cycle", "note": "Regardless of track. A Track 1A application responds to one challenge only." },
+    { "label": "Evaluation", "value": "75% committee / 25% psychometric", "note": "Rubric criteria scored 1–5; committee evaluation weighted 75%, team psychometric assessment 25%." },
+    { "label": "Language", "value": "English", "note": "All application responses, blueprints, documents and assessments." }
+  ],
+  "tracks": [
+    {
+      "id": "track-1a",
+      "name": "Track 1A — Respond to a published challenge",
+      "what": "Pick one of the 21 published enterprise challenge statements and propose a solution to it.",
+      "bestFor": "A specific, brief-aligned solution where the enterprise's data/site access is the main unlock.",
+      "constraint": "One challenge per application; one application per team per cycle. Cannot apply to several challenges with the same team.",
+      "source": "https://apply.kama.et/enterprises"
+    },
+    {
+      "id": "track-1b",
+      "name": "Track 1B — Propose your own innovation to an enterprise",
+      "what": "Bring your own solution that addresses an operational or strategic priority of a participating enterprise, outside the published challenges.",
+      "bestFor": "A solution with a clear enterprise buyer but no matching published brief.",
+      "constraint": "Still one application per team; enterprise must be selected.",
+      "source": "https://apply.kama.et/apply"
+    },
+    {
+      "id": "track-2",
+      "name": "Track 2 — National Innovation & Venture Building",
+      "what": "Solution-led route for national priorities or broader market needs; SOE collaboration is optional/selective, not guaranteed.",
+      "bestFor": "A venture that is bigger than one enterprise brief and can grow through open-market demand.",
+      "constraint": "Places are limited; validated primarily through open-market growth opportunities; psychometric assessment still mandatory.",
+      "source": "https://apply.kama.et/apply"
+    }
+  ],
+  "timeline": [
+    {
+      "phase": "Applications open",
+      "when": "26 November 2026",
+      "detail": "Portal opens for Cohort 1. Applications can be saved as drafts and edited until submission/deadline.",
+      "source": "https://apply.kama.et/apply"
+    },
+    {
+      "phase": "Applications close",
+      "when": "7 January 2027",
+      "detail": "Last day to submit. Once submitted, an application cannot be edited or withdrawn. The psychometric assessment cannot be retaken once started.",
+      "source": "https://apply.kama.et/faq"
+    },
+    {
+      "phase": "Review, team assessment and selection",
+      "when": "After submission / before immersion (no dates published)",
+      "detail": "Application review, a short team assessment within 48 hours of submitting, then the KAMA Selection Committee. Rubric scored 1–5; final selection is 75% committee evaluation + 25% psychometric. FAQ describes a double-blind committee evaluation.",
+      "source": "https://apply.kama.et/clinic"
+    },
+    {
+      "phase": "4-week immersion",
+      "when": "After selection (no start date published)",
+      "detail": "Four weeks inside the partner enterprise in Addis Ababa: solution co-creation, enterprise counterparts, data/site access. Accommodation provided. Up to three team members take part in person.",
+      "source": "https://apply.kama.et/faq"
+    },
+    {
+      "phase": "12-week pilot",
+      "when": "After immersion",
+      "detail": "Twelve weeks of operational pilot testing and validation in the live enterprise environment, with pilot resource support. At least one founder must work on it full-time for the 12 weeks.",
+      "source": "https://apply.kama.et/faq"
+    },
+    {
+      "phase": "3-month commercialisation",
+      "when": "After pilot",
+      "detail": "Scaling roadmap, customer onboarding and connections to growth capital. After the pilot, you and the enterprise jointly review outcomes and decide whether to proceed to commercial adoption or procurement; a pilot does not guarantee a contract.",
+      "source": "https://apply.kama.et/faq"
+    },
+    {
+      "phase": "Optional post-commercialisation support",
+      "when": "3–12 months after the core programme",
+      "detail": "May continue based on the venture's needs. This is stated as optional, not guaranteed.",
+      "source": "https://apply.kama.et/faq"
+    }
+  ],
+  "eligibility": [
+    { "rule": "Age", "detail": "Applicants must be at least 18 years old.", "source": "https://apply.kama.et/clinic" },
+    { "rule": "Nationality / residency", "detail": "Individual applicants must be Ethiopian citizens or legal residents of Ethiopia. In a team, at least one member must be an Ethiopian citizen. A startup registered outside Ethiopia needs at least one Ethiopian co-founder.", "source": "https://apply.kama.et/faq" },
+    { "rule": "Company", "detail": "No registered company is required. If applying through a registered startup, it must have operated for less than five years at application and must operate in Ethiopia. Selected teams without a legal entity are supported through registration before pilot deployment.", "source": "https://apply.kama.et/faq" },
+    { "rule": "Stage", "detail": "Open to ideas, prototypes, MVPs, validated ventures and scaling ventures. No finished product or co-founder required.", "source": "https://apply.kama.et/faq" },
+    { "rule": "Team size", "detail": "Solo applicants are allowed. The full founding team can apply, but only up to three team members can take part in the in-person immersion.", "source": "https://apply.kama.et/clinic" },
+    { "rule": "Immersion", "detail": "At least one team member must attend the four-week immersion in person in Addis Ababa. Accommodation is provided by KAMA for regional applicants.", "source": "https://apply.kama.et/faq" },
+    { "rule": "Time", "detail": "At least one team member must commit 20 hours/week during the immersion (track cards say 20 hrs/week for the full programme). At least one founder must be full-time for the 12-week pilot.", "source": "https://apply.kama.et/faq" },
+    { "rule": "Language", "detail": "All Cohort 1 responses, blueprints, supporting documents and psychometric assessments are in English.", "source": "https://apply.kama.et/faq" },
+    { "rule": "Application limit", "detail": "Each team may submit only one application per application cycle, regardless of track.", "source": "https://apply.kama.et/faq" }
+  ],
+  "application": {
+    "process": [
+      { "step": "1. Registration and eligibility", "detail": "Create an application profile, provide contact details, review requirements and consent." },
+      { "step": "2. Founder and team profile", "detail": "Add founding team members; select up to three (including yourself) for the in-person immersion." },
+      { "step": "3. Idea or startup profile", "detail": "Idea/startup name, sector, development stage, users/customers/traction." },
+      { "step": "4. Track selection", "detail": "Track 1A (published challenge), Track 1B (own enterprise innovation), or Track 2 (national/market solution)." },
+      { "step": "5. Venture Blueprint", "detail": "Written responses covering problem, solution, business model, target market and a first-four-weeks immersion plan." },
+      { "step": "6. Supporting information", "detail": "Optional demo links, pitch deck, pitch video or other evidence." },
+      { "step": "7. Team psychometric assessment", "detail": "Timed individual assessment, single sitting: numerical reasoning, logical reasoning, situational judgement, general knowledge. Mandatory; cannot be retaken once started." },
+      { "step": "8. Review and submission", "detail": "Edit until the deadline; once submitted, cannot edit or withdraw. Keep the confirmation reference ID." }
+    ],
+    "blueprint": {
+      "publishedDetail": "How-it-works says 5 structured prompts at 150–250 words each, covering problem, solution, target customers, market opportunity and team capability. Challenge briefs say to answer Venture Blueprint prompts S1–S7 plus a first-four-weeks plan P1–P4. The exact prompts are not published on the public pages; they appear inside the application form after sign-in.",
+      "documents": "Optional pitch deck (PDF, up to 12 slides) or concept brief (PDF, up to 2 pages). Demo links/videos also optional.",
+      "language": "English",
+      "source": "https://apply.kama.et/how-it-works"
+    },
+    "selection": {
+      "method": "Evaluators score each rubric criterion from 1 to 5. Final selection combines 75% committee evaluation and 25% team psychometric assessment.",
+      "doubleBlind": "FAQ and how-it-works describe a transparent, fair, consistent double-blind committee evaluation. The Terms also permit sharing application materials with designated evaluators and say submissions are non-confidential — see Risks.",
+      "feedback": "The Terms say KAMA has no obligation to provide written feedback or scoring rationale for a rejection.",
+      "source": "https://apply.kama.et/clinic"
+    }
+  },
+  "evaluation": [
+    {
+      "track": "Track 1A — Enterprise Challenge Response",
+      "weights": [
+        { "criterion": "Problem Understanding", "weight": 10, "detail": "Clarity on the enterprise challenge root cause and operational constraints." },
+        { "criterion": "Problem–Solution Fit and Value Proposition", "weight": 25, "detail": "Direct alignment with brief requirements and measurable pilot impact." },
+        { "criterion": "Innovation Novelty", "weight": 20, "detail": "Technical differentiation and advantage over existing approaches." },
+        { "criterion": "Business Model", "weight": 20, "detail": "Clear revenue, pricing and deployment sustainability beyond the pilot." },
+        { "criterion": "Market Potential, Scalability and Commercial Viability", "weight": 25, "detail": "Adoption readiness, team capability and expansion potential." }
+      ]
+    },
+    {
+      "track": "Track 1B — Open Enterprise Proposal",
+      "weights": [
+        { "criterion": "Strategic Alignment", "weight": 15, "detail": "Clear relevance to the target enterprise unit and operational priority." },
+        { "criterion": "Problem–Solution Fit and Value Proposition", "weight": 25, "detail": "Strength of the solution and measurable benefit to enterprise operations." },
+        { "criterion": "Innovation and Novelty", "weight": 15, "detail": "Uniqueness of technology, design or delivery approach." },
+        { "criterion": "Business Model and Commercial Viability", "weight": 25, "detail": "Realistic enterprise economics, procurement path and unit viability." },
+        { "criterion": "Market Potential and Scalability", "weight": 20, "detail": "Potential to replicate across enterprise departments or wider sectors." }
+      ]
+    },
+    {
+      "track": "Track 2 — National Innovation & Venture Building",
+      "weights": [
+        { "criterion": "Problem Identification and National Relevance", "weight": 20, "detail": "Significance of the market gap and alignment with national priorities." },
+        { "criterion": "Problem–Solution Fit and Value Proposition", "weight": 25, "detail": "Evidence the solution addresses validated user or industry pain points." },
+        { "criterion": "Innovation and Novelty", "weight": 15, "detail": "Originality and defensibility relative to current alternatives." },
+        { "criterion": "Business Model and Commercial Viability", "weight": 20, "detail": "Path to paying customers, revenue generation and venture sustainability." },
+        { "criterion": "Market Potential, Scalability and Wider Impact", "weight": 20, "detail": "Long-term growth trajectory and broader economic impact." }
+      ]
+    }
+  ],
+  "support": [
+    "Access to pilot environments: enterprise data, live testbeds, sites, system sandboxes and enterprise counterparts, as outlined in each challenge brief.",
+    "Expert support: technical advisory, domain specialists, mentorship and venture-building guidance.",
+    "Market access: engagement with partner enterprises as potential customers, commercial partners and distribution channels.",
+    "Investor connections: EIH and enterprise corporate venture capital, angel networks, institutional VCs and the Ethiopian Securities Exchange (ESX) crowdfunding platform.",
+    "Four-week immersion in Addis Ababa, with accommodation provided (the site says for selected teams / regional applicants).",
+    "Twelve-week pilot with pilot resource support.",
+    "Three months of commercialisation support.",
+    "No application fee and no equity taken."
+  ],
+  "afterSelection": {
+    "immersion": "Four weeks inside the enterprise in Addis Ababa, co-creating and validating the solution with enterprise teams, experts and mentors.",
+    "pilot": "Twelve weeks on real operations. The briefs list explicit pilot measures per challenge (for example, bags matched, fault-location time, loans flagged early, parcels delivered).",
+    "commercialisation": "Three months of support and connections to growth capital; scaling roadmap and customer onboarding.",
+    "outcome": "You and the enterprise jointly review pilot outcomes and decide whether to proceed into commercial adoption or procurement terms. Completing a pilot does not automatically guarantee a contract.",
+    "ip": "Founders retain pre-existing IP and proprietary code. Specific pilot co-development or licensing terms are agreed before pilot launch. The Terms say submitted application materials themselves are non-confidential — see Risks."
+  },
+  "risksAndDiscrepancies": [
+    { "level": "high", "title": "Terms say submissions are NOT confidential", "detail": "The Terms of Use (Section 1) say all application materials are deemed non-confidential, create no fiduciary relationship, and the Program Host may pursue similar or competing ideas; applicants waive related claims. Section 1.4 explicitly says do not submit source code, proprietary algorithms, unpatented blueprints or trade secrets. This conflicts with the FAQ's wording about strict confidentiality protocols and evaluator NDAs. Treat the Terms as the controlling legal text and submit only a high-level, non-confidential proposal.", "source": "https://apply.kama.et/terms" },
+    { "level": "high", "title": "One application only — not one per challenge", "detail": "Each team may submit one application per cycle, regardless of track. A Track 1A application responds to one challenge only. A solo applicant must therefore choose a single challenge (or use Track 1B/2), not shortlist several as separate applications.", "source": "https://apply.kama.et/faq" },
+    { "level": "high", "title": "No guarantee of funding, procurement or a contract", "detail": "The Terms state no obligation to provide seed capital, grants, commercial pilot agreements or procurement. The FAQ says a successful pilot leads to a joint review, not an automatic contract. 'Pilot resource support' is not quantified anywhere on the public site.", "source": "https://apply.kama.et/faq" },
+    { "level": "medium", "title": "Commitment is heavy and partly inconsistent", "detail": "Track cards say 20 hrs/week for the full programme, including full-time participation during immersion, piloting and commercialisation. Eligibility wording says at least one member commits 20 hrs/week during the four-week immersion. The pilot separately requires one founder full-time for 12 weeks. Plan for the heavier reading.", "source": "https://apply.kama.et/faq" },
+    { "level": "medium", "title": "Application process pages disagree on structure", "detail": "How-it-works shows 5 steps and calls step 1 a 'founder grit assessment'; the application/clinic pages show 8 steps with a psychometric assessment (numerical, logical, situational judgement, general knowledge). Challenge briefs mention S1–S7 + P1–P4. The exact form is login-gated.", "source": "https://apply.kama.et/how-it-works" },
+    { "level": "medium", "title": "No withdrawal after submission", "detail": "Once submitted, an application cannot be edited or withdrawn. The psychometric assessment cannot be retaken once started. Review before submitting.", "source": "https://apply.kama.et/faq" },
+    { "level": "medium", "title": "Double-blind vs designated evaluators", "detail": "FAQ/how-it-works describe a double-blind committee evaluation. The Terms allow sharing materials with external selection committee members, partners, SOEs, government institutions and third-party platforms. These can coexist (blind initial scoring, wider later review), but do not assume anonymity.", "source": "https://apply.kama.et/terms" },
+    { "level": "low", "title": "One challenge PDF is missing", "detail": "The EEU 'Know every transformer's load' brief has no 'View Challenge Brief (PDF)' button on the public page, although the HTML brief is complete. The other 20 challenges have PDFs; all 21 have source pages and archived HTML text.", "source": "https://apply.kama.et/enterprises/ethiopian-electric-utility" },
+    { "level": "low", "title": "Clinic dates and recordings were not yet posted", "detail": "At capture time the Application Clinic said in-person and online session dates would be posted shortly, and recordings would appear after sessions. Check the clinic page for updates.", "source": "https://apply.kama.et/clinic" }
+  ],
+  "unknowns": [
+    "The exact Venture Blueprint prompts (S1–S7) and first-four-weeks plan questions (P1–P4) are inside the signed-in application form; not captured without creating an account.",
+    "Cohort start date, selection notification date, number of places and pilot funding amount are not published.",
+    "The dollar/ETB value of 'pilot resource support' is not stated; each brief lists data/sites/counterparts, not a budget.",
+    "Application Clinic dates, times and recordings were not posted at capture time.",
+    "The second EEU challenge has no PDF download on the public page.",
+    "No public JSON API for challenge data was found; the portal is server-rendered Next.js and the briefs are generated as signed PDFs."
+  ],
+  "faqHighlights": [
+    { "q": "Do I need a registered company?", "a": "No. Selected teams without a legal entity are supported through registration before pilot deployment." },
+    { "q": "Does KAMA take equity?", "a": "No. KAMA states it is equity-free; startups retain ownership." },
+    { "q": "Is there a cost?", "a": "No application or participation fee." },
+    { "q": "How long is the programme?", "a": "Approximately 6–8 months core: 4-week immersion + 3-month pilot + 3-month commercialisation; optional 3–12 months of post-support." },
+    { "q": "How many team members go to Addis?", "a": "Up to three, including yourself, for the four-week immersion. The full team can apply." },
+    { "q": "Can I apply to several challenges?", "a": "No. One application per team per cycle; a Track 1A application responds to one challenge." },
+    { "q": "What is the psychometric assessment?", "a": "A mandatory timed assessment in one sitting covering numerical reasoning, logical reasoning, situational judgement and general knowledge; 25% of final selection." },
+    { "q": "What happens after a successful pilot?", "a": "Joint review of outcomes; possible commercial adoption or procurement terms. Not guaranteed." },
+    { "q": "Can I apply again if not selected?", "a": "Yes, in future cohorts." }
+  ]
+}

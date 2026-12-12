@@ -1,0 +1,22 @@
+{
+  "name": "kama-decision-desk",
+  "version": "1.0.0",
+  "description": "Local decision dashboard for KAMA Ethiopia innovation challenges",
+  "private": true,
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "serve": "node server.js",
+    "crawl": "node scripts/crawl.mjs",
+    "analyze": "node scripts/analyze.mjs",
+    "export": "node scripts/export.mjs",
+    "refresh": "node scripts/crawl.mjs && node scripts/analyze.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "playwright-core": "^1.65.2"
+  }
+}
